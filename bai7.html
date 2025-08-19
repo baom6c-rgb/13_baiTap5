@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let arr = [5, 12, 7, 20, 3, 15, 9, 10, 25, 8];
+    let V = 15;
+
+    let index = -1;
+
+
+    for (let i = 0; i < arr.length; i++) {
+        if (arr[i] === V) {
+            index = i;
+            break;
+        }
+    }
+
+    if (index !== -1) {
+
+        for (let j = index; j < arr.length - 1; j++) {
+            arr[j] = arr[j + 1];
+        }
+
+        arr[arr.length - 1] = 0;
+
+        console.log("Mảng sau khi xóa V:", arr);
+    } else {
+        console.log("V is not in the array");
+    }
+
+
+</script>
+</body>
+</html>
+

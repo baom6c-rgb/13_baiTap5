@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let arr = [5, 12, 7, 20, 3, 15, 9, 10, 25, 8];
+
+    let max = arr[0];
+    let sum = 0;
+
+    for (let i = 0; i < arr.length; i++) {
+        if (arr[i] > max) {
+            max = arr[i];
+        }
+        sum += arr[i];
+    }
+
+    let average = sum / arr.length;
+
+    console.log("Giá trị lớn nhất trong mảng là: " + max);
+    console.log("Giá trị trung bình của mảng là: " + average);
+
+</script>
+</body>
+</html>
